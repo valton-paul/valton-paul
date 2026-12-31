@@ -50,6 +50,8 @@ My progress through a DevSecOps curriculum: notes, scripts and exercises. Curren
 
 ### 🎨 [paulfolio](https://github.com/valton-paul/paulfolio)
 
+[![CI](https://github.com/valton-paul/atlastcg/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/valton-paul/atlastcg/actions/workflows/ci.yml)
+
 My portfolio, designed as a CI/CD pipeline you run stage by stage, with an interactive terminal.
 
 `Vue` `TypeScript`
